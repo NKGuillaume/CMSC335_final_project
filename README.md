@@ -1,8 +1,8 @@
 3. Folder structure
 project/
+
 ├── server.js              # app setup, DB connection, mounts routers
 ├── .env                   # MONGO_URI, PORT (never commit)
-├── .gitignore             # node_modules, .env
 ├── package.json
 ├── models/
 │   └── Portfolio.js       # Mongoose schema and model
