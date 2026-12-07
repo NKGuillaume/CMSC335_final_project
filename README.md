@@ -2,21 +2,52 @@
 project/
 
 ├── server.js              # app setup, DB connection, mounts routers
+
+
 ├── .env                   # MONGO_URI, PORT (never commit)
+
+
 ├── package.json
+
+
 ├── models/
+
+
 │   └── Portfolio.js       # Mongoose schema and model
+
+
 ├── routes/
+
+
 │   ├── accounts.js        # home, sign-up, log-in
+
+
 │   └── portfolio.js       # create, buy, view
+
+
 ├── services/
+
+
 │   └── prices.js          # all Yahoo Finance calls live here
+
+
 ├── views/
+
+
 │   ├── home.ejs
+
+
 │   ├── createPortfolio.ejs
+
+
 │   ├── confirmation.ejs
+
+
 │   └── viewPortfolio.ejs
+
+
 └── public/
+
     └── styles.css
 
 Keeping the API calls in one file (services/prices.js) means if Yahoo breaks, only that file changes.
