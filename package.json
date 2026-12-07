@@ -1,0 +1,18 @@
+{
+  "name": "cmsc335_final_project",
+  "version": "1.0.0",
+  "description": "CMSC335 final project",
+  "main": "display.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/NKGuillaume/CMSC335_final_project.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/NKGuillaume/CMSC335_final_project/issues"
+  },
+  "homepage": "https://github.com/NKGuillaume/CMSC335_final_project#readme"
+}
